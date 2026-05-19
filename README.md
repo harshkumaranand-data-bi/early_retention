@@ -15,7 +15,7 @@ How to create a Early Retention Cohort to track user engagement across the first
 - Excel-based analytical storytelling
 
 ## Tools Used
-- Excel
+- Advanced Excel
 - Pivot Tables
 
 ## Insights
