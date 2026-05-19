@@ -1,19 +1,28 @@
 # Early Retention View
 
 ## Project Overview
-How to create a Early Retention Cohort
+How to create a Early Retention Cohort to track user engagement across the first 7 days after registration.
 
 ## Features
-- Cohort retention matrix
+- Cohort-based early retention matrix
 - Dynamic formulas
+- Conditional formatting heatmaps
+- Weekly cohort tracking
+- Retention trend visualization
+- Raw data to pivot-based analytical model
+- User lifecycle behavior
+- Retention metrics
+- Excel-based analytical storytelling
 
 ## Tools Used
 - Excel
 - Pivot Tables
 
 ## Insights
-- Retention drops after D2
-- Difficult to retain users after D3
+- D1 retention remained consistently strong across cohorts (~70–90%)
+- Significant drop observed after Day 3, highlighting early engagement challenges
+- A few cohorts showed better stickiness with comparatively higher D3/D4 retention
+- Most cohorts approached near-zero retention by Day 7, indicating scope for lifecycle interventions
 
 ## Terminology Used
 - Reg. Date : Signup/Registration date of a new user
